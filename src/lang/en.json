@@ -1682,5 +1682,9 @@
     "opushLevelActive": "Active",
     "opushLevelTimeSensitive": "Time Sensitive (breaks through Focus)",
     "opushGroup": "Group",
-    "opushSoundDescription": "Optional. A sound name such as chime or alarm. Leave empty to use the app's default sound."
+    "opushSoundDescription": "Optional. A sound name such as chime or alarm. Leave empty to use the app's default sound.",
+    "wayvzApiKeyDescription": "Your WAYVZ API key. Keys that start with sk_test_ use the free sandbox: messages are simulated, never charged and never reach a phone. Use a key that starts with sk_live_ to send real SMS.",
+    "wayvzSenderId": "Sender ID",
+    "wayvzSenderIdDescription": "A sender ID registered on your WAYVZ account: up to 11 letters or digits, or a number of up to 15 digits.",
+    "wayvzRecipientsDescription": "One or more mobile numbers in international format, separated by a comma (for example 971501234567). Spaces, a leading + and a 00 prefix are removed; an invalid number stops the alert with an error."
 }

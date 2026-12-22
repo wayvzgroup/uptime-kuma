@@ -83,6 +83,7 @@ import Telnyx from "./Telnyx.vue";
 import Threema from "./Threema.vue";
 import Trigv from "./Trigv.vue";
 import Twilio from "./Twilio.vue";
+import WAYVZ from "./WAYVZ.vue";
 import Webhook from "./Webhook.vue";
 import WeCom from "./WeCom.vue";
 import GoAlert from "./GoAlert.vue";
@@ -206,6 +207,7 @@ const NotificationFormList = {
     twilio: Twilio,
     Splunk: Splunk,
     SpugPush: SpugPush,
+    wayvz: WAYVZ,
     webhook: Webhook,
     WeCom: WeCom,
     GoAlert: GoAlert,

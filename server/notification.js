@@ -83,6 +83,7 @@ const Threema = require("./notification-providers/threema");
 const Trigv = require("./notification-providers/trigv");
 const Twilio = require("./notification-providers/twilio");
 const Splunk = require("./notification-providers/splunk");
+const WAYVZ = require("./notification-providers/wayvz");
 const Webhook = require("./notification-providers/webhook");
 const WeCom = require("./notification-providers/wecom");
 const GoAlert = require("./notification-providers/goalert");
@@ -217,6 +218,7 @@ class Notification {
             new Trigv(),
             new Twilio(),
             new Splunk(),
+            new WAYVZ(),
             new Webhook(),
             new WeCom(),
             new GoAlert(),

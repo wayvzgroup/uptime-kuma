@@ -289,6 +289,7 @@ export default {
                 telnyx: "Telnyx",
                 Teltonika: this.$t("Teltonika SMS Gateway"),
                 twilio: "Twilio",
+                wayvz: "WAYVZ SMS",
             };
 
             // Email - Email services
